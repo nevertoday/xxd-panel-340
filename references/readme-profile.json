@@ -1,0 +1,109 @@
+{
+  "skill_description": "XXD Panel 340｜Visual Singularity: keeps the photo and extracts only its single most memorable core as one tiny black-and-white mark — a silhouette, outline or abstract sign that keeps who faces what and in which pose, set at a precise centre-of-gravity point in an almost entirely white field, with at most a few sparing radial or engraving-like lines pulling the eye toward it, no texture, clothing or setting, pure black and white with very little grey, and only a few small words near an edge. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-340 or asks for an extreme-whitespace black-and-white emblem, tiny silhouette sign or minimal conceptual mark from a photo.",
+  "short_description": "视觉奇点：把照片只留成一枚极小的黑白剪影符号，周围几乎全是留白",
+  "zh-CN": {
+    "name": "视觉奇点",
+    "tagline": "把照片收成一枚极小的黑白记号，周围几乎全是空白。",
+    "look": "下半几乎是一整片白，只在一个精准的位置放着一枚很小的黑色记号：剪影、轮廓或抽象符号，只保留谁在面向什么、是什么姿态，去掉服装、表情、材质和环境。最多有几道克制的放射线、透视线或版刻般的排线把视线引向它，不铺满画面。颜色只有黑和白，偶尔一点灰。边缘或角落可能有一两行很小的字，像实验海报上的标注。",
+    "traits": [
+      "极小黑白符号",
+      "极端留白",
+      "剪影提取",
+      "中心引力"
+    ],
+    "good": [
+      "主体和方向关系一目了然的照片：一个人望向远方、一只鸟停在电线上、一个人走向一扇门",
+      "姿态本身就有意味的瞬间：仰头、伸手、跳起、独坐",
+      "想做成极简海报、书封或带哲学感的小 Logo 的照片"
+    ],
+    "poor": [
+      "需要保留色彩、细节或多人关系的照片，大部分信息都会被删掉",
+      "主体轮廓不清、动作含糊的照片，压成剪影后认不出来",
+      "想要满版黑白插画、复杂版画纹理或完整太阳、山峰、风景的需求"
+    ]
+  },
+  "en": {
+    "name": "Visual Singularity",
+    "tagline": "Reduces your photo to one tiny black-and-white mark in a field that is almost entirely blank.",
+    "look": "The design is almost all white, with one very small black mark set at a precise point: a silhouette, outline or abstract sign that keeps only who is facing what and in which pose, with clothing, expression, texture and setting removed. At most a few restrained radial lines, perspective lines or engraving-like hatching lead the eye to it, never filling the frame. Colour is only black and white, with a touch of grey at most. One or two lines of very small text may sit at an edge or corner, like a note on an experimental poster.",
+    "traits": [
+      "Tiny black-and-white sign",
+      "Extreme whitespace",
+      "Silhouette extraction",
+      "Central pull"
+    ],
+    "good": [
+      "Photos where the subject and its direction read at once: someone gazing into the distance, a bird on a wire, a person walking toward a door",
+      "Moments where the pose itself carries meaning: looking up, reaching out, jumping, sitting alone",
+      "Photos you want as a minimal poster, book cover or small logo with a philosophical feel"
+    ],
+    "poor": [
+      "Photos that need colour, detail or relationships between several people, since most of that is removed",
+      "Photos with unclear outlines or vague action, which become unrecognisable as a silhouette",
+      "Requests for a full-bleed black-and-white illustration, heavy printmaking texture or complete suns, mountains or landscapes"
+    ]
+  },
+  "ja": {
+    "name": "視覚の特異点",
+    "tagline": "写真を、ほとんどが余白の中に置かれたごく小さな白黒の印にします。",
+    "look": "画面はほぼ一面の白で、ある正確な位置にとても小さな黒い印だけが置かれます。シルエット、輪郭、抽象的な記号のいずれかで、誰が何に向き合い、どんな姿勢かだけを残し、服装、表情、質感、背景は取り除きます。視線を導くのは、控えめな放射線、透視線、版刻のような線影がせいぜい数本で、画面を埋めることはありません。色は黒と白だけで、灰色がわずかに入る程度です。端や隅に、実験的なポスターの注記のような小さな文字が一、二行入ることがあります。",
+    "traits": [
+      "極小の白黒記号",
+      "極端な余白",
+      "シルエットの抽出",
+      "中心への引力"
+    ],
+    "good": [
+      "主役と向きの関係がすぐ読める写真：遠くを見つめる人、電線にとまる鳥、扉へ向かって歩く人",
+      "ポーズそのものに意味がある瞬間：見上げる、手を伸ばす、跳ぶ、ひとりで座る",
+      "ミニマルなポスター、本の表紙、哲学的な雰囲気の小さなロゴにしたい写真"
+    ],
+    "poor": [
+      "色、細部、複数人の関係を残したい写真（情報の大半が削られます）",
+      "輪郭がはっきりせず動きもあいまいな写真（シルエットにすると判別できません）",
+      "全面の白黒イラスト、重厚な版画の質感、太陽や山や風景をまるごと描くことを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "시각적 특이점",
+    "tagline": "사진을 거의 전부가 여백인 화면 속 아주 작은 흑백 표식 하나로 만듭니다.",
+    "look": "화면은 거의 전부 흰색이고, 정확한 한 지점에 아주 작은 검은 표식 하나만 놓입니다. 실루엣, 윤곽, 추상 기호 중 하나로, 누가 무엇을 향해 어떤 자세인지만 남기고 옷차림, 표정, 질감, 배경은 지웁니다. 시선을 이끄는 것은 절제된 방사선, 투시선, 판각 같은 해칭 몇 줄이 고작이며 화면을 채우지 않습니다. 색은 검정과 흰색뿐이고 회색이 아주 조금 들어갈 정도입니다. 가장자리나 구석에 실험적인 포스터의 주석 같은 작은 글자가 한두 줄 들어갈 수 있습니다.",
+    "traits": [
+      "아주 작은 흑백 기호",
+      "극단적 여백",
+      "실루엣 추출",
+      "중심의 인력"
+    ],
+    "good": [
+      "주인공과 방향 관계가 한눈에 읽히는 사진: 먼 곳을 바라보는 사람, 전깃줄 위의 새, 문을 향해 걷는 사람",
+      "자세 자체에 의미가 있는 순간: 올려다보기, 손 뻗기, 뛰어오르기, 홀로 앉기",
+      "미니멀 포스터, 책 표지, 철학적인 느낌의 작은 로고로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "색, 세부, 여러 사람의 관계를 살려야 하는 사진(정보 대부분이 지워집니다)",
+      "윤곽이 불분명하고 동작이 모호한 사진(실루엣으로 만들면 알아볼 수 없습니다)",
+      "화면 가득한 흑백 일러스트, 무거운 판화 질감, 해나 산이나 풍경 전체를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "التفرّد البصري",
+    "tagline": "يختزل صورتك في علامة سوداء وبيضاء صغيرة جداً وسط مساحة تكاد تكون فارغة كلها.",
+    "look": "يكاد التصميم يكون أبيض بالكامل، ولا يحمل إلا علامة سوداء صغيرة جداً في نقطة محسوبة بدقة: ظلّ أو خط خارجي أو رمز مجرّد يحتفظ فقط بمن يواجه ماذا وبأي وضعية، بعد حذف الملابس والتعابير والخامات والمكان. لا يقود العين إليها سوى بضعة خطوط شعاعية أو خطوط منظور أو تظليل شبيه بالحفر، باقتصاد شديد ودون أن تملأ الصورة. الألوان أسود وأبيض فقط، مع قليل من الرمادي في أقصى الأحوال. قد يظهر سطر أو سطران من نص صغير جداً عند حافة أو زاوية، كملاحظة على ملصق تجريبي.",
+    "traits": [
+      "علامة صغيرة بالأسود والأبيض",
+      "فراغ أقصى",
+      "استخلاص الظلّ",
+      "جاذبية مركزية"
+    ],
+    "good": [
+      "صور يُقرأ فيها العنصر واتجاهه فوراً: شخص يحدّق في البعيد، طائر على سلك، شخص يمشي نحو باب",
+      "لحظات تحمل فيها الوضعية نفسها معنى: رفع الرأس، مدّ اليد، القفز، الجلوس وحيداً",
+      "صور تريدها ملصقاً بسيطاً أو غلاف كتاب أو شعاراً صغيراً ذا طابع فلسفي"
+    ],
+    "poor": [
+      "صور تحتاج إلى الألوان أو التفاصيل أو العلاقات بين عدة أشخاص، إذ يُحذف معظم ذلك",
+      "صور غير واضحة الحدود أو مبهمة الحركة، فلا يُعرف ظلّها",
+      "طلب رسم كامل بالأسود والأبيض أو ملمس حفر طباعي كثيف أو شموس وجبال ومناظر طبيعية كاملة"
+    ]
+  }
+}

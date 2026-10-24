@@ -1,6 +1,6 @@
 ---
 name: xxd-panel-340
-description: "Create XXD Panel 340 raster artwork: a faithful photograph paired with one tiny black-and-white visual singularity, extreme blank space, and a precise symbolic reduction. Accepts one image or a directory batch and supports top-bottom, left-right, design-only and four-device wallpaper outputs; multiple ratios or exact sizes; prompt-generated, user-exact or text-free typography. Use whenever the user invokes xxd-panel-340 or asks for this 视觉奇点 style."
+description: "XXD Panel 340｜Visual Singularity: keeps the photo and extracts only its single most memorable core as one tiny black-and-white mark — a silhouette, outline or abstract sign that keeps who faces what and in which pose, set at a precise centre-of-gravity point in an almost entirely white field, with at most a few sparing radial or engraving-like lines pulling the eye toward it, no texture, clothing or setting, pure black and white with very little grey, and only a few small words near an edge. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-340 or asks for an extreme-whitespace black-and-white emblem, tiny silhouette sign or minimal conceptual mark from a photo."
 ---
 
 # XXD Panel 340
